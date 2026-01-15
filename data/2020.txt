@@ -1,0 +1,15 @@
+Year: 2020
+
+Company Annual Report 2020
+
+Total Revenue: 1.2 Million USD
+Total Expenses: 800,000 USD
+Net Profit: 400,000 USD
+
+Key Events:
+- Company expanded operations to two new cities.
+- Launched first version of the internal CRM system.
+- Faced temporary shutdown during Q2 due to COVID-19.
+
+Employee Count: 45
+Customer Satisfaction Score: 78%

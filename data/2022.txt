@@ -1,0 +1,15 @@
+Year: 2022
+
+Company Annual Report 2022
+
+Total Revenue: 2.5 Million USD
+Total Expenses: 1.4 Million USD
+Net Profit: 1.1 Million USD
+
+Key Events:
+- Opened new headquarters office.
+- Migrated infrastructure to cloud services.
+- Introduced AI-based customer support chatbot.
+
+Employee Count: 85
+Customer Satisfaction Score: 88%

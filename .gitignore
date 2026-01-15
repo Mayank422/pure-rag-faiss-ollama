@@ -1,0 +1,20 @@
+# Ignore virtual environment
+rag_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# FAISS index / pickle files
+*.pkl
+*.faiss
+*.index
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
